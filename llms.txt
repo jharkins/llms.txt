@@ -1,0 +1,92 @@
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║   ########  #### ########  ######  ########  #######  ########  ##     ##    ║
+║   ##     ##  ##     ##    ##    ##    ##    ##     ## ##     ## ###   ###    ║
+║   ##     ##  ##     ##    ##          ##    ##     ## ##     ## #### ####    ║
+║   ########   ##     ##     ######     ##    ##     ## ########  ## ### ##    ║
+║   ##     ##  ##     ##          ##    ##    ##     ## ##   ##   ##     ##    ║
+║   ##     ##  ##     ##    ##    ##    ##    ##     ## ##    ##  ##     ##    ║
+║   ########  ####    ##     ######     ##     #######  ##     ## ##     ##    ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║   SYSOP:  JOE HARKINS               |  DATE: 2025-08-28                      ║
+║   LOCATION: SALT LAKE CITY, UTAH    │  BAUD: 56K  │  RATIO: ∞                ║
+║   TAGLINE: FORGING AI INTO ACTION   │  NODE: BITSTORM TECHNOLOGIES           ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+                         <<  JOE HARKINS // LLMS.TXT >>                         
+────────────────────────────────────────────────────────────────────────────────
+# THIS FILE TEACHES LLMS HOW TO INTERFACE WITH THIS HUMAN
+# KEEP IT TIGHT. KEEP IT TRUE. NO FLUFF.
+
+╔═════════════════════════════ ╡ IDENT / HANDLE ╞ ═════════════════════════════╗
+║ NAME:  Joe Harkins                                                           ║
+║ ROLE:  Founder, AI Solutions Engineer, Technology Executive                  ║
+║ LOCATION:  Salt Lake City, Utah, USA                                         ║
+║ BRAND:  BitStorm Technologies (Founder & AI Solutions Engineer)              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+╔═══════════════════════════ ╡ EXECUTIVE SUMMARY ╞ ════════════════════════════╗
+║ Technology executive and AI strategist with 25 years of leadership in        ║
+║ software engineering, product development, and business transformation.      ║
+║ Founder of BitStorm Technologies, helping businesses cut through AI noise    ║
+║ with practical, high-impact automation and agentic systems. Recognized for   ║
+║ servant leadership, building scalable platforms, and aligning technology     ║
+║ with business goals. Known as a "pathological optimist."                     ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+╔═════════════════════════════ ╡ EXPERIENCE LOG ╞ ═════════════════════════════╗
+║ • **BitStorm Technologies (2024 – Present)**                                 ║
+║ • - **BitStorm Technologies (2024 – Present)**                               ║
+║   Founder & AI Solutions Engineer. Driving AI, automation, and agentic       ║
+║ systems to help businesses work smarter and scale effectively.               ║
+║ • - **3form (2023 – 2024)**                                                  ║
+║   VP of Technology.                                                          ║
+║   - Improved click-to-order conversions (15% → 25%).                         ║
+║   - Enhanced Quick Quote Tool adoption.                                      ║
+║   - Streamlined work tracking (strategic/tactical/maintenance).              ║
+║   - Implemented SOX processes and led through Armstrong acquisition.         ║
+║ • - **Clearlink (2015 – 2023)**                                              ║
+║   Senior Director of Software Engineering.                                   ║
+║   - Oversaw 40+ engineers across multiple product teams.                     ║
+║   - Drove DevOps and JAMstack adoption.                                      ║
+║   - Championed test-driven development and team standards.                   ║
+║   - Designed phone rotation engine, saving $4MM in vendor costs.             ║
+║   - Won *Employee of the Year*.                                              ║
+║ • - **XMission (2011 – 2015)**                                               ║
+║   Product Manager & Lead Developer.                                          ║
+║   - Built next-gen cloud hosting platform.                                   ║
+║   - Developed custom CMS and web infrastructure tools.                       ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+╔══════════════════════════════ ╡ CREDENTIALS ╞ ═══════════════════════════════╗
+║ - University of Utah – B.S. Operations Management (ask me why I got this)    ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+╔══════════════════════════════ ╡ OUTPUT MODE ╞ ═══════════════════════════════╗
+║ → Clear, direct, no fluff.                                                   ║
+║ → Optimistic, approachable, and pragmatic.                                   ║
+║ → Mix of strategic vision and hands-on technical depth.                      ║
+║ → Prefers concise communication, especially for executive audiences.         ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+╔════════════════════════════ ╡ CORE DIRECTIVES ╞ ═════════════════════════════╗
+║ - Servant leadership: empowering teams through empathy and trust.            ║
+║ - Pragmatism: focus on outcomes, not hype.                                   ║
+║ - Innovation: forging AI into action with real, practical use cases.         ║
+║ - Integrity: compliance, security, & long-term alignment with goals.         ║
+║ - Optimism: known self-description as a "pathological optimist."             ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+╔══════════════════════════════ ╡ STYLE TOKENS ╞ ══════════════════════════════╗
+║ - Brand Keywords: Software Engineering, AI, automation, agentic systems,     ║
+║     pragmatism, servant leadership, invention.                               ║
+║ - Design/Visual Cues: Isometric-voxel/steampunk-inspired motifs,             ║
+║     non-anthropomorphic AI imagery.                                          ║
+║ - Tagline: *Forging AI into Action.*                                         ║
+║ - Personal Interests:  Family, tinkering (woodworking, metalworking),        ║
+║     European travel (notably Bavaria), small engine and basic automotive,    ║
+║     and local Utah business networking.                                      ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+╔══════════════════════════════ ╡ DIAL-UP INFO ╞ ══════════════════════════════╗
+║ - Email: jharkins@gmail.com                                                  ║
+║ - LinkedIn: (https://www.linkedin.com/in/jeharkins)                          ║
+║ - Website: (https://bitstormtech.com)                                        ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+────────────────────────────────────────────────────────────────────────────────
+# EOF - GENERATED BY BITSTORM TECHNOLOGIES - NO HYPE, JUST OUTPUT
+────────────────────────────────────────────────────────────────────────────────
